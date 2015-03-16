@@ -3,11 +3,11 @@ Questa wiki nasce con l'intento di ospitare link, documentazione e in generale e
 
 Il corso si suddivide in quattro sezioni che vi prepareranno al progetto finale: 
 
-*Introduzione a Processing - Giacomo Leonzi  
-*Introduzione ad Arduino - Giacomo Leonzi  
-*Introduzione al CAS 2D e al Taglio Laser - Elena Pressaco  
-*Introduzione alla modellazione e alla stampa 3D - Gianluca Pugliese  
-*Progetto Finale  
+* Introduzione a Processing - Giacomo Leonzi  
+* Introduzione ad Arduino - Giacomo Leonzi  
+* Introduzione al CAS 2D e al Taglio Laser - Elena Pressaco  
+* Introduzione alla modellazione e alla stampa 3D - Gianluca Pugliese  
+* Progetto Finale  
 
 ***
 
@@ -29,13 +29,13 @@ Fate riferimento al codice e immagini prodotte da Giacomo che vedete hostete su 
 
 ***
 
-###Introduzione al CAS 2D e al Taglio Laser
+###Introduzione al CAS 2D e al Taglio Laser  
 
-[Intro al Lasercut](http://www.slideshare.net/FablabItalia/intro-al-lasercut)
-[Tutorial di Lasercut](http://www.slideshare.net/FablabItalia/tutorial-lasercut)
+[Intro al Lasercut](http://www.slideshare.net/FablabItalia/intro-al-lasercut)  
+[Tutorial di Lasercut](http://www.slideshare.net/FablabItalia/tutorial-lasercut)  
 ***
 
-##Intro a Modellazione 3D e Stampa 3D
+##Intro a Modellazione 3D e Stampa 3D  
 
-[Intro al 3D Printing](http://www.slideshare.net/FablabItalia/intro-al-3d-printing?related=1) 
-[Tutorial 3D Printing](http://www.slideshare.net/FablabItalia/130114-tutorial-3-d-printing)
+[Intro al 3D Printing](http://www.slideshare.net/FablabItalia/intro-al-3d-printing?related=1)   
+[Tutorial 3D Printing](http://www.slideshare.net/FablabItalia/130114-tutorial-3-d-printing)  
