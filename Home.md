@@ -3,11 +3,11 @@ Questa wiki nasce con l'intento di ospitare link, documentazione e in generale e
 
 Il corso si suddivide in quattro sezioni che vi prepareranno al progetto finale: 
 
-##Introduzione a Processing
-##Introduzione ad Arduino
-##Introduzione al CAS 2D e al Taglio Laser
-##Introduzione alla modellazione e alla stampa 3D 
-##Progetto Finale
+*Introduzione a Processing - Giacomo Leonzi
+*Introduzione ad Arduino - Giacomo Leonzi
+*Introduzione al CAS 2D e al Taglio Laser - Elena Pressaco
+*Introduzione alla modellazione e alla stampa 3D - Gianluca Pugliese
+*Progetto Finale
 
 ***
 
