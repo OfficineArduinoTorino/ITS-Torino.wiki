@@ -31,8 +31,11 @@ Fate riferimento al codice e immagini prodotte da Giacomo che vedete hostete su 
 
 ###Introduzione al CAS 2D e al Taglio Laser
 
+[Intro al Lasercut](http://www.slideshare.net/FablabItalia/intro-al-lasercut)
+[Tutorial di Lasercut](http://www.slideshare.net/FablabItalia/tutorial-lasercut)
 ***
 
 ##Intro a Modellazione 3D e Stampa 3D
 
-<iframe src="//www.slideshare.net/slideshow/embed_code/15881456" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="//www.slideshare.net/FablabItalia/intro-al-3d-printing" title="Intro al 3D Printing" target="_blank">Intro al 3D Printing</a> </strong> from <strong><a href="//www.slideshare.net/FablabItalia" target="_blank">Fablab Torino</a></strong> </div>
+[Intro al 3D Printing](http://www.slideshare.net/FablabItalia/intro-al-3d-printing?related=1)
+[Tutorial 3D Printing](http://www.slideshare.net/FablabItalia/130114-tutorial-3-d-printing)
